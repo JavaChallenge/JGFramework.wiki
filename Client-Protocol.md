@@ -96,19 +96,17 @@ Each turn server send some data.
   "name": "turn",
   "args": [
     101,
-    [
-      {
-        "static": [],
-        "dynamic": [],
-        "transient": [
-          {
-            "type": "bomb",
-            "position": {"x": 13, "y": 19},
-            "duration": 2,
-          }
-        ]
-      }
-    ]
+    {
+      "static": [],
+      "dynamic": [],
+      "transient": [
+        {
+          "type": "bomb",
+          "position": {"x": 13, "y": 19},
+          "duration": 2,
+        }
+      ]
+    }
   ]
 }
 ```

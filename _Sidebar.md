@@ -9,5 +9,6 @@
 
 ### Protocols
 * [[UI Protocol]]
+* [[Client Protocol]]
 * [[Terminal Protocol]]
   * [[Commands]]

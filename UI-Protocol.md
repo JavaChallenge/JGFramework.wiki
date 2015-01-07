@@ -38,7 +38,7 @@ Token is 32 character from `a-zA-Z0-9`. Default value for token is 32 `0` charac
 
 **sender**: Server
 
-First server send `init` message. Init message contain tree data.
+First server send `init` message. Init message contain three data.
 
 - `info`: Object contain general data about game. for example map size or number of players. info object must contain `turn` key. if game not started yet, turn must be `-1`. Also `views` key is required.
 - `map`: Array of objects. each object must has unique `id` key. id is string width maximum 16 character length from `a-zA-Z0-9_-`.

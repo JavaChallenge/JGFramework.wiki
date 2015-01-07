@@ -79,6 +79,7 @@ First server send `init` message. Init message contain three data.
         "position": {"x": 12, "y": 15},
       }
     ]
+  ]
 }
 ```
 

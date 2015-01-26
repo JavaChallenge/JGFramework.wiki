@@ -29,3 +29,6 @@
 ### endGame : 
 
 ### exit : 
+
+##Other commands:
+Other commands must be handled by game developers. They could be regarded as user defined commands.

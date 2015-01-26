@@ -1,4 +1,4 @@
-### Terminal Configuration
+### TerminalNetwork Configuration
 network/terminal.conf
 ```json
 {

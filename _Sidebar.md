@@ -1,17 +1,14 @@
-# Index
-## Introduction
+## Index
+### Introduction
 * [[Home]]
 
-## Architecture
+### Architecture
 * [General Architecture](Architecture)
 * [[Server Architecture]]
   * [[GameHandler]]
 
-## Protocols
-### Network Protocols
+### Protocols
 * [[UI Protocol]]
 * [[Client Protocol]]
 * [[Terminal Protocol]]
   * [[Commands]]
-
-### Server Protocols

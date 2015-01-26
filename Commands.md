@@ -7,8 +7,8 @@
 - `set-port -s <port_number>` : Change default port and current port.
 
 ### set-ip :
-- `set-ip <ip_number>` : You can set server ip before connecting.
-- `set-ip -s <ip_number>` : Change default server ip and current server ip.
+- `set-ip <ip>` : You can set server ip before connecting.
+- `set-ip -s <ip>` : Change default server ip and current server ip.
 
 ### connect :
 

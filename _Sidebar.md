@@ -7,8 +7,11 @@
 * [[Server Architecture]]
   * [[GameHandler]]
 
-### Protocols
+## Protocols
+### Network Protocols
 * [[UI Protocol]]
 * [[Client Protocol]]
 * [[Terminal Protocol]]
   * [[Commands]]
+
+### Server Protocols

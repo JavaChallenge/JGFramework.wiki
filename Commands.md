@@ -11,6 +11,10 @@
 - `set-ip -s <ip>` : Change default server ip and current server ip.
 
 ### connect :
+- `connect` : Try to connect to server.
+
+### disconnect : 
+- `disconnect` : Disconnecting from sever.
 
 ### status : 
 

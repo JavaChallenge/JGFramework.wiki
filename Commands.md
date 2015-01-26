@@ -28,8 +28,4 @@
 
 ### endGame : 
 
-### connect: 
-
-### disconnect : 
-
 ### exit : 

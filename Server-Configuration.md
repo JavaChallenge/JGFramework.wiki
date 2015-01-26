@@ -1,1 +1,1 @@
-TODO
+## Terminal Configuration

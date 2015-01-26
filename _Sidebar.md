@@ -1,8 +1,8 @@
-## Index
-### Introduction
+# Index
+## Introduction
 * [[Home]]
 
-### Architecture
+## Architecture
 * [General Architecture](Architecture)
 * [[Server Architecture]]
   * [[GameHandler]]

@@ -13,6 +13,6 @@ The game run in server. As mentioned, this framework support turn base games. It
 Each player of your game is a client. In the beginning of each turn, server send information of the past turn and client can determine what want to do and send several events to server according to its demand.
 
 ## UI
-UI will show the game to who want to see it. send the information of each turn by tcp connection to UI. In this project we don't implement UI. However we have a node.js server and will share it.
+UI will show the game to who want to see it. Server send the information of each turn by tcp connection to UI. In this project we don't implement UI. However we have a node.js server and will share it.
 
 you can see more detail in [[Architecture]]

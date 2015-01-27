@@ -1,6 +1,7 @@
 ## Index
 ### Introduction
 * [[Home]]
+* [[Get started]]
 
 ### Architecture
 * [General Architecture](Architecture)

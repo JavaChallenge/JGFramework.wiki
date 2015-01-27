@@ -38,7 +38,7 @@ Token is 32 character from `a-zA-Z0-9`. Default value for token is 32 `0` charac
 
 **sender**: Server
 
-If the token sent by the client was wrong, server sends a wrong token message to the client.
+When a token is wrong, server sends a wrong token message to the client.
 
 ```json
 {

@@ -2,6 +2,7 @@
 ### Introduction
 * [[Home]]
 * [[Get started]]
+* [[Requirements]]
 
 ### Architecture
 * [General Architecture](Architecture)

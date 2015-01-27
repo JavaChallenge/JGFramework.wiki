@@ -1,2 +1,2 @@
 Java
-node.js or node web kit
+node.js or node-webkit

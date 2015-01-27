@@ -9,8 +9,8 @@
 * [[Server Architecture]]
   * [[GameHandler]]
 
-### Configuration
-* [[Server Configuration]]
+### Configurations
+* [[Server Configurations]]
 
 ### Protocols
 * [[UI Protocol]]

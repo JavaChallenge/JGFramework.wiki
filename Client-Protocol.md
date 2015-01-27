@@ -34,6 +34,19 @@ Token is 32 character from `a-zA-Z0-9`. Default value for token is 32 `0` charac
 }
 ```
 
+### Wrong Token
+
+**sender**: Server
+
+If the token sent by the client was wrong, server sends a wrong token message to the client.
+
+```json
+{
+  "name": "wrong token",
+  "args": []
+}
+```
+
 ### Init
 
 **sender**: Server
@@ -130,5 +143,17 @@ Data is an object of an event.
 	  ]
       }
   ]
+}
+```
+
+### Shutdown
+**sender**: Server
+
+Server sends this message when the game is finished and there is no further message transmission.
+
+```json
+{
+  "name": "shutdown",
+  "args": []
 }
 ```

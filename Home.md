@@ -1,7 +1,7 @@
 ### what is JGFramework?
 JGFramework is a java framework for turn base games that developed for **Java Challenge 2015**.
 It provides many features that you need for a simple multi player game.
-In this architecture has 3 parts : 
+This framework has 3 parts : 
 - [Server](#server)
 - [Client](#client)
 - [UI](#ui)

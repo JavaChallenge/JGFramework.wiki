@@ -64,7 +64,6 @@ First server send `init` message. Init message contain three data.
     {
       "turn": 100,
       "teams": ["team1", "team2"],
-      "views": ["global", "team1", "team2"],
       "mapSize": {
         "height": 30,
         "width": 60

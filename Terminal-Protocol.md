@@ -19,6 +19,8 @@ All transferred message between server and Terminal is json string followed by `
 
 When terminal connected to server, terminal send his token to server. Then server send initial data to terminal. After initialization server is ready for terminal requests. So terminal can send its request and waiting for report of server.
 
+![](http://www.plantuml.com:80/plantuml/png/2qajoitCIynHqBLJ24ujAaijKh1IACdFJitZWdA14Y4mHLOAcNcP9Lmv-Va5N0eAYJab2a1A0I6FR4XoVcvkObuAK45gJd4gRdMfPQbv9SYgiDfRb5gGNmHM1ZGIY040)
+
 ## Actions
 
 ### Token

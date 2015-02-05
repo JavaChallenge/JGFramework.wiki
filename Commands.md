@@ -20,6 +20,8 @@
 
 ### newGame : 
 
+### startGame : 
+
 ### loadGame : 
 
 ### pauseGame : 

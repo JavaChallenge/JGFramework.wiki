@@ -134,8 +134,9 @@ Data is an object of an event.
 {
   "name": "event",
   "args": [
-      {"name" : "move",
-	"options" : [
+      {"type" : "move",
+       "objectId" : "546",
+	"args" : [
 		"player1",
 		"x:15",
 		"y:7"

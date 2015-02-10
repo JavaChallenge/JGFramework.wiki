@@ -64,6 +64,9 @@ First server send `init` message. Init message contain three data.
     {
       "turn": 100,
       "teams": ["team1", "team2"],
+      "your_info" : {"name" : "team2",
+                     "id" : 1
+       }
       "mapSize": {
         "height": 30,
         "width": 60

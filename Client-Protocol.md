@@ -19,6 +19,8 @@ All transferred message between server and Client is json string followed by `\0
 
 When Client connected to server, Client send his token to server. Then server send initial data to Client. After initialization each turn server send data to Client and Client will send its events to Server.
 
+![lifecycle](http://www.plantuml.com/plantuml/png/Syx9JCqhKT2rKmXEBIfBBLAmKYZ9pqxDuu9oWHBE42LM2fbvcILSEVdv1LmAG815GKbfKHvOpXdJrDGoe0XNQbuABit56QKbAVdbUG00)
+
 ## Actions
 
 ### Token
